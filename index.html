@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skintel | AI Skin Diagnosis</title>
+    <link rel="icon" href="components/S.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-fullscreen">
+        <div class="auth-card">
+
+            <!-- LEFT IMAGE/INFO PANEL -->
+<div class="auth-left">
+    <video autoplay muted loop class="auth-video">
+        <source src="components/video_bg.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="auth-left-content">
+        <img src="components/Skintel.png" alt="Skintel Logo" class="auth-logo">
+        <p>Understand your skin, enhance your care, all in one place.</p>
+    </div>
+</div>
+
+            <!-- RIGHT FORM PANEL -->
+            <div class="auth-right">
+
+                <!-- Toggle Tabs -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" id="loginTab">Login</button>
+                    <button class="auth-tab" id="signupTab">Signup</button>
+                </div>
+
+                <!-- LOGIN FORM -->
+                <form id="loginForm" class="auth-form active">
+                    <h2>Login</h2>
+                    <input type="email" class="auth-input" placeholder="Email" required>
+                    <input type="password" class="auth-input" placeholder="Password" required>
+                    <button type="submit" class="auth-primary">Login</button>
+
+                    <div class="auth-small">
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <!-- Social Login -->
+                     <div class="auth-or"><span>or</span></div>
+                    <div class="social-list">
+                        <a href="https://accounts.google.com" target="_blank" class="social-btn">
+                            <img src="components/google_logo.png" alt="Google">
+                            Continue with Google
+                        </a>
+                        <a href="https://www.apple.com" target="_blank" class="social-btn">
+                            <img src="components/apple_logo.png" alt="Apple">
+                            Continue with Apple
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" class="social-btn">
+                            <img src="components/facebook_logo.png" alt="Facebook">
+                            Continue with Facebook
+                        </a>
+                    </div>
+                    
+                    <div class="auth-small">
+                    Don't have an account? <a href="#" id="switchToSignup">Signup</a>
+                    </div>
+                </form>
+
+                <!-- SIGNUP FORM -->
+                <form id="signupForm" class="auth-form">
+                    <div class="auth-status" id="signupStatus"></div>
+                    <h2>Signup</h2>
+                    <input type="text" class="auth-input" placeholder="Full Name" required>
+                    <input type="email" class="auth-input" placeholder="Email" required>
+                    <input type="password" class="auth-input" placeholder="Password" required>
+                    <button type="submit" class="auth-primary">Signup</button>
+
+                    <div class="auth-small">
+                        Already have an account? <a href="#" id="switchToLogin">Login</a>
+                    </div>
+
+                    <!-- Social Signup -->
+                    <div class="auth-or"><span>or</span></div>
+                    <div class="social-list">
+                        <a href="https://accounts.google.com" target="_blank" class="social-btn">
+                            <img src="components/google_logo.png" alt="Google">
+                            Continue with Google
+                        </a>
+                        <a href="https://www.apple.com" target="_blank" class="social-btn">
+                            <img src="components/apple_logo.png" alt="Apple">
+                            Continue with Apple
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" class="social-btn">
+                            <img src="components/facebook_logo.png" alt="Facebook">
+                            Continue with Facebook
+                        </a>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
