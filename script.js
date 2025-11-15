@@ -75,7 +75,7 @@ function validateEmail(email) {
 
 
 function validatePassword(password) {
-    const passRegex = /^(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}$/;
+    const passRegex = /^(?=.*[0-9])(?=.*[!@#$%^&*])(?=.*[A-Z]).{12,}$/;
     return passRegex.test(password);
 }
 
@@ -147,3 +147,4 @@ loginBtn.addEventListener("click", e => {
     showLoginStatus(`✅ Welcome back, ${storedUser.firstName}!`, true);
     // Redirect to main app page here
 });
+
